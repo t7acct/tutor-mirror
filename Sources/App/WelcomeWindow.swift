@@ -33,15 +33,15 @@ final class WelcomeWindow: NSWindow {
         let name = Settings.receiverName
         let rows = [
             Self.row("ipad.landscape", "Connect your iPad",
-                     "On the iPad, open Control Center → Screen Mirroring → \(name). Keep both on the same Wi-Fi. If macOS asks to find devices on your local network, click Allow."),
+                     "On the iPad, open Control Center → Screen Mirroring → \(name). If macOS asks to find devices on your local network, click Allow."),
             Self.row("rectangle.inset.filled.and.person.filled", "Share the window, not the screen",
                      "In Meet, Zoom or Teams, share the \(Settings.appName) window. The student then sees only the iPad: the window has no title bar. Drag the picture to move it."),
             Self.row(MirrorHoldMode.frozen.symbol, "Freeze or blank it",
                      "Click the mirror window, then press F to hold the picture still while you flip to the answers, or B for a \"One moment…\" screen. Press F again to go live or B again to show the picture."),
             Self.row("pencil.tip.crop.circle", "Draw, zoom, crop and save",
                      "D draws on the picture, pinch or ⌘-scroll zooms in, View → Crop hides the status bar, and ⌘S saves the board to Pictures."),
-            Self.row("point.3.connected.trianglepath.dotted", "Skip the router (beta)",
-                     "View → Connect Directly to iPad makes the iPad send straight to this Mac over the link AirDrop uses. In my tests the Wi-Fi delay per frame went from 22 ms to 2 ms. Try it once the normal way works."),
+            Self.row("point.3.connected.trianglepath.dotted", "Direct link (beta)",
+                     "On by default. If your iPad asks for a code, enter the four digits shown on this Mac. For Wi-Fi only, turn off View → Connect Directly to iPad (Beta) and put both devices on the same network."),
             Self.row("eye.slash", "Some things are just for you",
                      "Your mouse pointer over the mirror, the freeze and blank badges, the lag meter (⌘L), the drawing toolbar and this window never show up in screen sharing."),
         ]

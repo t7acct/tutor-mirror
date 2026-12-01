@@ -1,8 +1,10 @@
 # Direct link (beta): measurements
 
-TutorMirror 0.4.0 can take the picture straight from the iPad over AWDL, the
-peer-to-peer Wi-Fi link AirDrop uses, instead of through the router. Turn it
-on with View → Connect Directly to iPad (Beta). It's off by default.
+TutorMirror has supported AirPlay over AWDL, the peer-to-peer Wi-Fi link
+AirDrop uses, since 0.4.0. The current source enables the direct link by
+default and still listens on the local network. In the 0.4.0 to 0.4.3 releases,
+turn it on under **View › Connect Directly to iPad (Beta)**. Use the same
+menu item to switch back to the local network alone.
 
 ## Why
 

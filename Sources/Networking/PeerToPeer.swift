@@ -4,9 +4,8 @@ import Network
 import dnssd
 import os
 
-/// Experiment, off by default (`Settings.peerToPeer`): AirPlay over AWDL, the
-/// peer-to-peer Wi-Fi link AirDrop uses, so the iPad can send straight to this
-/// Mac instead of through the router.
+/// AirPlay over AWDL, the peer-to-peer Wi-Fi link AirDrop uses. The default
+/// (`Settings.peerToPeer`) lets the iPad connect directly or through the router.
 ///
 /// Which Bonjour registration lands where, checked with `dns-sd` on macOS 27
 /// (register a test service, browse with `-i awdl0` and `-i en0`):

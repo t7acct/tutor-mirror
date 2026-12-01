@@ -6,7 +6,7 @@ import Foundation
 ///     defaults write local.tutormirror maxFPS -int 120
 ///     defaults write local.tutormirror streamWidth -int 2732
 ///     defaults write local.tutormirror streamHeight -int 2048
-///     defaults write local.tutormirror peerToPeer -int 2     (experiment, see `peerToPeer`)
+///     defaults write local.tutormirror peerToPeer -int 2     (direct link only)
 ///
 /// Stream settings (size, fps) are sent to the iPad when it connects, so
 /// reconnect the iPad after changing them.
@@ -54,13 +54,13 @@ enum Settings {
 
     /// Beta: let the iPad send straight to this Mac over AWDL, the
     /// peer-to-peer Wi-Fi link AirDrop uses, instead of through the router.
-    ///   0 = off: normal Wi-Fi only (the default)
+    ///   0 = off: normal Wi-Fi only
     ///   1 = advertise and listen on normal Wi-Fi and AWDL (View › Connect
-    ///       Directly to iPad)
+    ///       Directly to iPad, the default)
     ///   2 = AWDL only, so the iPad can't pick the router path (defaults only)
     /// Read once at launch (see `PeerToPeer`): reopen after changing it.
     static var peerToPeer: Int {
-        get { int("peerToPeer", 0) }
+        get { int("peerToPeer", PeerToPeer.Mode.alsoAWDL.rawValue) }
         set { d.set(newValue, forKey: "peerToPeer") }
     }
 

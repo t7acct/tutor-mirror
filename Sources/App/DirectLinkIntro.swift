@@ -33,7 +33,7 @@ final class DirectLinkIntroWindow: NSWindow {
 
         let title = NSTextField(labelWithString: "Connect straight to your iPad")
         title.font = .systemFont(ofSize: 24, weight: .bold)
-        let subtitle = NSTextField(wrappingLabelWithString: "New in \(Settings.appName) 0.4 (beta): the iPad can send the picture straight to this Mac instead of through your router.")
+        let subtitle = NSTextField(wrappingLabelWithString: "The direct link is on by default. It lets your iPad send the picture straight to this Mac and keeps your regular Wi-Fi available.")
         subtitle.font = .systemFont(ofSize: 14)
         subtitle.textColor = .secondaryLabelColor
         subtitle.alignment = .center
